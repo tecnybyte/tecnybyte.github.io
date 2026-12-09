@@ -1,299 +1,193 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tecnybyte | Electrónica, IoT, Automatización y Desarrollo Tecnológico</title>
-    
-    <!-- Metaetiquetas SEO Profesionales -->
-    <meta name="description" content="Tecnybyte comparte proyectos de electrónica, Arduino, ESP32, IoT, automatización, impresión 3D, programación y desarrollo tecnológico para estudiantes y profesionales.">
-    <meta name="author" content="Tecnybyte">
-    <meta name="theme-color" content="#0D1117">
-    <meta name="robots" content="index, follow">
-    <link rel="canonical" href="https://tecnybyte.github.io/">
-    <meta property="og:url" content="https://tecnybyte.github.io/">
-    <meta property="og:site_name" content="Tecnybyte">
-    <meta property="og:locale" content="es_MX">
+  <meta charset="UTF-8">
+  <!-- Perfil del creador: metadatos para buscadores; no se muestra en la interfaz -->
+  <meta name="author" content="José Antonio Pérez Delgado">
+  <meta name="creator" content="José Antonio Pérez Delgado">
+  <meta name="profile:first_name" content="José Antonio">
+  <meta name="profile:last_name" content="Pérez Delgado">
+  <meta name="keywords" content="TECNYBYTE, José Antonio Pérez Delgado, desarrollador de software para eventos, Gallos Racing 2026, segundo lugar nacional DGETI-BP, CBTIS 229, maker, electrónica, robótica, IoT, programación, impresión 3D, automatización">
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Tecnybyte">
-    <meta name="twitter:description" content="Electrónica, IoT, Automatización y Desarrollo Tecnológico">
-    <meta name="twitter:image" content="https://tecnybyte.github.io/assets/img/favicon.png">
-
-    <!-- Favicon / Logo para la pestaña del navegador -->
-    <link rel="icon" type="image/png" href="assets/img/favicon.png">
-    
-    <!-- Open Graph -->
-    <meta property="og:title" content="Tecnybyte | Ideas, Electrónica y Automatización">
-    <meta property="og:description" content="Explora proyectos de hardware, microcontroladores, IoT y contenido técnico avanzado.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://tecnybyte.github.io/assets/img/favicon.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Tecnybyte - Electrónica e Innovación">
-    <meta name="keywords" content="Arduino, ESP32, ESP8266, Raspberry Pi, Electrónica, PLC, Automatización, IoT, Desarrollo Web, Programación, Microcontroladores, PCB, Impresión 3D">
-    
-    <!-- Google Fonts optimizadas -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-
-    <!-- Enlace a la Hoja de Estilos CSS -->
-    <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TECNYBYTE — Maker Studio | Aprende, experimenta y construye</title>
+  <meta name="description" content="Maker studio de electrónica, robótica, IoT, software, impresión 3D y automatización. Proyectos reales, herramientas y aprendizaje práctico.">
+  <meta name="author" content="José Antonio Pérez Delgado">
+  <meta name="theme-color" content="#080d18">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tecnybyte.github.io/">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <meta property="og:title" content="TECNYBYTE — Maker Studio | Aprende, experimenta y construye">
+  <meta property="og:description" content="Aprende haciendo. Explora electrónica, robótica, IoT, programación e impresión 3D.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TECNYBYTE Maker Studio">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:url" content="https://tecnybyte.github.io/">
+  <meta property="og:image" content="https://tecnybyte.github.io/assets/img/scara_robot.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/maker-shell.css">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 </head>
-<body>
+<body class="home-page">
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="TECNYBYTE inicio">
+      <img src="assets/img/favicon.png" alt="" class="brand-mark">
+      <span class="brand-name">TECNY<span>BYTE</span><small>TECHNOLOGY SOLUTIONS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <nav class="site-nav" id="navMenu" aria-label="Navegación principal">
+      <a href="#inicio" class="active">Inicio</a><a href="perfil-jose-antonio-perez-delgado.html">Nosotros</a><a href="#especialidades">Áreas</a>
+      <a href="#proyectos-destacados">Proyectos</a><a href="#aprende">Aprende</a><a href="https://www.youtube.com/@tecnybyte">Contenido</a><a href="#comunidad">Comunidad</a>
+      <a href="herramientas.html">Herramientas <span>↗</span></a>
+    </nav>
+  </header>
 
-    <!-- Pantalla de Carga Rápida (Pop-up Palabra x Palabra) -->
-    <div id="loader-screen">
-        <div class="loader-content">
-            <span class="loader-word">Ideas</span>
-            <span class="loader-word">•</span>
-            <span class="loader-word">Electrónica</span>
-            <span class="loader-word">•</span>
-            <span class="loader-word">Automatización</span>
+  <main>
+    <section class="hero-editorial" id="inicio">
+      <div class="hero-rail"><span>01 / 04</span><span>ENGINEERING · MAKING · TECHNOLOGY</span></div>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <p class="eyebrow"><i></i> CONSTRUYENDO TECNYBYTE</p>
+          <h1>IDEAS QUE<br>SE CONVIERTEN<br><em>EN TECNOLOGÍA.</em></h1>
+          <p class="hero-description">Diseñamos, experimentamos y construimos soluciones reales combinando electrónica, programación, automatización y creatividad.</p>
+          <div class="hero-actions">
+            <a class="button button-accent" href="#proyectos-destacados">EXPLORAR PROYECTOS <span>↗</span></a>
+            <a class="text-link" href="#nosotros">CONOCE TECNYBYTE <span>→</span></a>
+          </div>
         </div>
-    </div>
-
-    <!-- Elementos Interactivos Globales -->
-    <div class="cursor" id="cursor"></div>
-    <div class="cursor-follower" id="cursor-follower"></div>
-    <div id="scroll-progress"></div>
-
-    <header>
-        <div class="logo-container">
-            <div class="tb-logo-badge">
-                <img src="assets/img/favicon.png" alt="Tecnybyte Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
-            </div>
-            <div class="brand-text">
-                <h1>TECNY<span>BYTE</span></h1>
-                <span>Ideas • Electrónica • Automatización</span>
-            </div>
+        <div class="hero-image-wrap">
+          <div class="hero-image-frame"><img src="assets/img/scara_robot.jpeg" alt="Prototipo de brazo robótico SCARA desarrollado en TECNYBYTE"></div>
+          <div class="image-index">TB / LAB_001</div>
+          <div class="image-note"><b>PROTOTIPADO REAL</b><span>Robótica · Diseño · Control</span></div>
+          <div class="hero-crosshair">+</div>
         </div>
-
-        <!-- Botón de Hamburguesa para Celular -->
-        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <nav id="navMenu">
-            <ul>
-                <li><a href="#inicio" style="color: var(--accent-blue);">Inicio</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
-                <li><a href="#especialidades">Especialidades</a></li>
-                <li><a href="#youtube">YouTube</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-                <li><a href="reparaciones.html">Reparaciones</a></li>
-                <li><a href="herramientas.html">Herramientas</a></li>
-            </ul>
-        </nav>
-    </header>
-
-    <!-- 1. Hero Section -->
-    <section class="hero" id="inicio">
-        <div class="eslogan-bar">> Electrónica • Automatización • Innovación</div>
-        <h2>INNOVACIÓN EN HARDWARE Y TECNOLOGÍA</h2>
-        <p>Acercando la ingeniería y el desarrollo de sistemas embebidos a estudiantes, makers y profesionales a través de contenido técnico avanzado.</p>
-        <div class="hero-buttons">
-            <a href="#nosotros" class="cta-btn">[ VER PROYECTOS ]</a>
-            <a href="#youtube" class="cta-btn secondary">[ VER VIDEOS ]</a>
-            <a href="#contacto" class="cta-btn">[ CONTACTAR ]</a>
-        </div>
+      </div>
+      <div class="hero-bottom"><span>TECNOLOGÍA PARA ENTENDERSE, NO SOLO PARA ADMIRARSE.</span><span>DESLIZA PARA EXPLORAR ↓</span></div>
     </section>
 
-    <!-- 2. ¿Quiénes somos? & Timeline -->
-    <section class="section-container" id="nosotros">
-        <h3 class="section-title">¿QUIÉNES <span>SOMOS?</span></h3>
-        <div class="about-box">
-            TecnyByte nace con el objetivo de acercar la electrónica y la tecnología a estudiantes, makers e ingenieros mediante contenido educativo, proyectos reales e innovación constante.
-        </div>
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-year">2024</div>
-                <div class="timeline-desc">Fundación del canal y primeros prototipos hardware.</div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-year">2025</div>
-                <div class="timeline-desc">Lanzamiento de proyectos IoT y domótica avanzada.</div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-year">2026</div>
-                <div class="timeline-desc">Renovación total de imagen y expansión educativa.</div>
-            </div>
-            <div class="timeline-item">
-                <div class="timeline-year">Futuro</div>
-                <div class="timeline-desc">Cursos especializados, comunidad y escalabilidad global.</div>
-            </div>
-        </div>
+    <section class="intro-strip">
+      <div class="strip-label">[ NUESTRA VISIÓN ]</div>
+      <h2>NO SOLO HABLAMOS DE TECNOLOGÍA.<br><em>LA CONSTRUIMOS.</em></h2>
+      <p>Un espacio para aprender haciendo: desde el primer circuito hasta sistemas conectados y proyectos de ingeniería.</p>
     </section>
 
-    <!-- 4. Áreas de Especialización -->
-    <section class="section-container" id="especialidades">
-        <h3 class="section-title">ÁREAS DE <span>ESPECIALIZACIÓN</span></h3>
-        <div class="specs-grid">
-            <div class="spec-card">
-                <div class="spec-icon">⚡</div>
-                <h3>Electrónica</h3>
-                <p>Diseño de circuitos analógicos y digitales, PCBs y análisis de componentes.</p>
-            </div>
-            <div class="spec-card">
-                <div class="spec-icon">🤖</div>
-                <h3>Robótica</h3>
-                <p>Cinemática de brazos robóticos, servomotores y control de movimiento.</p>
-            </div>
-            <div class="spec-card">
-                <div class="spec-icon">💻</div>
-                <h3>Programación</h3>
-                <p>Desarrollo de firmware en C++, Python y optimización de código en microcontroladores.</p>
-            </div>
-            <div class="spec-card">
-                <div class="spec-icon">📡</div>
-                <h3>IoT</h3>
-                <p>Conectividad inalámbrica mediante MQTT, ESP32 y tableros en Node-RED.</p>
-            </div>
-            <div class="spec-card">
-                <div class="spec-icon">🖨️</div>
-                <h3>Impresión 3D</h3>
-                <p>Prototipado rápido, optimización de perfiles de impresión y piezas mecánicas.</p>
-            </div>
-            <div class="spec-card">
-                <div class="spec-icon">⚙</div>
-                <h3>Automatización</h3>
-                <p>Sistemas domóticos a escala, control industrial y lógica de relés.</p>
-            </div>
-        </div>
+    <section class="about-section section-pad reveal" id="nosotros">
+      <div class="section-kicker"><span>01 — QUIÉNES SOMOS</span><span>TECNYBYTE / MAKER STUDIO</span></div>
+      <div class="about-grid">
+        <div class="about-heading"><p class="eyebrow">IDEAS · ELECTRÓNICA · AUTOMATIZACIÓN</p><h2>MÁS QUE<br>TECNOLOGÍA.<br><em>INGENIO EN ACCIÓN.</em></h2></div>
+        <div class="about-copy"><p class="large-copy">TECNYBYTE nace de la curiosidad por entender cómo funcionan las cosas y de las ganas de construir algo propio.</p><p>Compartimos procesos, pruebas, errores y resultados de proyectos relacionados con electrónica, programación, robótica, IoT e impresión 3D. Queremos que la tecnología sea accesible, práctica y emocionante.</p><a href="#youtube" class="line-link">DESCUBRE LO QUE HACEMOS <span>↗</span></a></div>
+      </div>
+      <div class="stats-grid">
+        <div class="stat"><strong>06</strong><span>DISCIPLINAS MAKER</span></div>
+        <div class="stat"><strong>01</strong><span>MENTALIDAD: APRENDER HACIENDO</span></div>
+        <div class="stat"><strong>∞</strong><span>FORMAS DE EXPERIMENTAR</span></div>
+        <div class="stat"><strong>DIY</strong><span>HECHO PARA CREAR</span></div>
+      </div>
     </section>
 
-    <!-- 7. Tecnologías que Utilizamos (Carrusel Infinito) -->
-    <div class="tech-carousel">
-        <div class="tech-track">
-            <span class="tech-item">Arduino</span>
-            <span class="tech-item">ESP32</span>
-            <span class="tech-item">STM32</span>
-            <span class="tech-item">Raspberry Pi</span>
-            <span class="tech-item">Fusion 360</span>
-            <span class="tech-item">KiCad</span>
-            <span class="tech-item">Proteus</span>
-            <span class="tech-item">Python</span>
-            <span class="tech-item">C++</span>
-            <span class="tech-item">JavaScript</span>
-            <span class="tech-item">Arduino</span>
-            <span class="tech-item">ESP32</span>
-            <span class="tech-item">STM32</span>
-            <span class="tech-item">Raspberry Pi</span>
-            <span class="tech-item">Fusion 360</span>
-            <span class="tech-item">KiCad</span>
-            <span class="tech-item">Proteus</span>
-            <span class="tech-item">Python</span>
-            <span class="tech-item">C++</span>
-            <span class="tech-item">JavaScript</span>
-        </div>
-    </div>
-
-    <!-- 9. Canal de YouTube -->
-    <section class="section-container" id="youtube">
-        <h3 class="section-title">CANAL DE <span>YOUTUBE</span></h3>
-        <div class="spotlight-container">
-            <div class="video-card">
-                <div class="section-tag">
-                    <span>> VIDEO DESTACADO EN CANAL</span>
-                    <span class="live-badge">ELECTRÓNICA</span>
-                </div>
-                <div class="video-content-grid">
-                    <div class="video-wrapper">
-                        <iframe src="https://www.youtube.com/embed/TEieEGRKZgM" title="Compuerta Lógica NOT – El Inversor Lógico" allowfullscreen></iframe>
-                    </div>
-                    <div class="video-info">
-                        <h3>Compuerta Lógica NOT – El Inversor Lógico</h3>
-                        <p>> Comprende el funcionamiento fundamental del inversor lógico y cómo invierte las señales en tus circuitos electrónicos[cite: 1].</p>
-                        <a href="https://www.youtube.com/watch?v=TEieEGRKZgM" target="_blank" class="watch-yt-btn">VER EN YOUTUBE</a>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <section class="solutions-section section-pad reveal" id="especialidades">
+      <div class="section-kicker"><span>02 — LO QUE HACEMOS</span><span>CAPACIDADES / 06</span></div>
+      <div class="section-heading-row"><h2>ÁREAS PARA<br><em>EXPLORAR EL FUTURO.</em></h2><p>Del diseño digital al mundo físico. Conectamos disciplinas para convertir conceptos en sistemas funcionales.</p></div>
+      <div class="solutions-grid">
+        <a class="solution-card solution-featured" href="#proyectos-destacados"><span class="card-number">01 / HARDWARE</span><div class="solution-art art-robot"><span>01</span><b>ROBOTICS<br>& CONTROL</b></div><h3>Robótica</h3><p>Cinemática, servomotores, mecanismos y control de movimiento.</p><span class="card-arrow">↗</span></a>
+        <a class="solution-card" href="herramientas.html"><span class="card-number">02 / CIRCUITS</span><div class="solution-art art-circuit"><span>02</span><b>PCB<br>DESIGN</b></div><h3>Electrónica</h3><p>Diseño de circuitos, diagnóstico, componentes y PCBs.</p><span class="card-arrow">↗</span></a>
+        <a class="solution-card" href="#proyectos-destacados"><span class="card-number">03 / CONNECTIVITY</span><div class="solution-art art-iot"><span>03</span><b>CONNECTED<br>DEVICES</b></div><h3>IoT y sistemas embebidos</h3><p>ESP32, Arduino, Raspberry Pi, MQTT y sistemas conectados.</p><span class="card-arrow">↗</span></a>
+        <a class="solution-card" href="#proyectos-destacados"><span class="card-number">04 / SOFTWARE</span><div class="solution-art art-code"><span>04</span><b>CODE<br>TO CREATE</b></div><h3>Programación</h3><p>Python, C++, JavaScript y desarrollo de herramientas digitales.</p><span class="card-arrow">↗</span></a>
+        <a class="solution-card" href="#proyectos-destacados"><span class="card-number">05 / FABRICATION</span><div class="solution-art art-print"><span>05</span><b>3D<br>PROTOTYPING</b></div><h3>Impresión 3D</h3><p>Modelado, prototipado rápido y fabricación de piezas funcionales.</p><span class="card-arrow">↗</span></a>
+        <a class="solution-card" href="reparaciones.html"><span class="card-number">06 / INDUSTRY</span><div class="solution-art art-auto"><span>06</span><b>SMART<br>AUTOMATION</b></div><h3>Automatización</h3><p>Control industrial, domótica, PLC y lógica de relés.</p><span class="card-arrow">↗</span></a>
+      </div>
     </section>
 
-    <!-- Sección Widget Interactivo de Compuertas Lógicas -->
-    <section class="section-container" id="compuertas-interactivas">
-        <h3 class="section-title">LABORATORIO: <span>COMPUERTAS LÓGICAS</span></h3>
-        
-        <div class="about-box" style="margin-bottom: 30px; text-align: left;">
-            <p style="color: var(--text-main); font-size: 16px; margin-bottom: 10px;">
-                > ¿Por qué son importantes?
-            </p>
-            Son los bloques fundamentales de todo sistema digital y microcontrolador. Haz clic en los interruptores de entrada (0 / 1) para interactuar con las compuertas y ver cómo transforman las señales eléctricas en lógica binaria.
+    <section class="tech-band" aria-label="Tecnologías"><div class="tech-band-label">EN NUESTRO BANCO DE TRABAJO</div><div class="tech-track"><span>ARDUINO</span><i>✳</i><span>ESP32</span><i>✳</i><span>RASPBERRY PI</span><i>✳</i><span>PYTHON</span><i>✳</i><span>KI CAD</span><i>✳</i><span>FUSION 360</span><i>✳</i><span>JAVASCRIPT</span><i>✳</i><span>STM32</span><i>✳</i><span>ARDUINO</span><i>✳</i><span>ESP32</span><i>✳</i><span>RASPBERRY PI</span><i>✳</i></div></section>
+
+    <section class="maker-projects section-pad reveal" id="proyectos-destacados">
+      <div class="section-kicker"><span>03 — MAKER PORTFOLIO</span><span>IDEAS HECHAS PROTOTIPO</span></div>
+      <div class="section-heading-row"><h2>NO SE QUEDAN<br><em>EN LA LIBRETA.</em></h2><p>Un vistazo a proyectos, sistemas y experimentos. Cada ficha puede crecer con bitácora, esquemas, código y resultados.</p></div>
+      <div class="project-filterbar">
+        <span>EXPLORAR POR DISCIPLINA</span>
+        <div class="project-filters" role="group" aria-label="Filtrar proyectos">
+          <button class="filter-chip active" data-filter="all">Todos</button>
+          <button class="filter-chip" data-filter="robotica">Robótica</button>
+          <button class="filter-chip" data-filter="software">Software</button>
+          <button class="filter-chip" data-filter="iot">IoT</button>
         </div>
-
-        <div class="lab-container">
-            <div class="lab-controls">
-                <span class="lab-label">> ENTRADAS GLOBALES:</span>
-                <button class="input-btn" id="btn-a" onclick="toggleInput('A')">Entrada A: <span id="val-a">0</span></button>
-                <button class="input-btn" id="btn-b" onclick="toggleInput('B')">Entrada B: <span id="val-b">0</span></button>
-            </div>
-
-            <div class="specs-grid">
-                <div class="spec-card gate-card">
-                    <div class="spec-icon" style="color: var(--accent-blue);">NOT</div>
-                    <h3>Inversor Lógico</h3>
-                    <p>Invierte la señal de la Entrada A[cite: 1].</p>
-                    <div class="gate-status" id="not-output">Salida: <span>0</span></div>
-                    <div class="led-indicator" id="led-not"></div>
-                </div>
-
-                <div class="spec-card gate-card">
-                    <div class="spec-icon" style="color: var(--accent-blue);">AND</div>
-                    <h3>Conjunción</h3>
-                    <p>Activa solo si A y B están en 1.</p>
-                    <div class="gate-status" id="and-output">Salida: <span>0</span></div>
-                    <div class="led-indicator" id="led-and"></div>
-                </div>
-
-                <div class="spec-card gate-card">
-                    <div class="spec-icon" style="color: var(--accent-blue);">OR</div>
-                    <h3>Disyunción</h3>
-                    <p>Activa si A o B están en 1.</p>
-                    <div class="gate-status" id="or-output">Salida: <span>0</span></div>
-                    <div class="led-indicator" id="led-or"></div>
-                </div>
-            </div>
-        </div>
+      </div>
+      <div class="maker-project-grid" id="makerProjectGrid">
+        <article class="maker-project-card" data-category="robotica">
+          <div class="maker-project-visual scara-visual"><img src="assets/img/scara_robot.jpeg" alt="Prototipo de brazo robótico SCARA"><span class="visual-tag">HARDWARE / 001</span><b>SCARA<br>ROBOT</b><span class="visual-coordinate">19° 02' N / LAB</span></div>
+          <div class="maker-project-meta"><span>ROBÓTICA · MECATRÓNICA</span><span>01 / 03</span></div>
+          <h3>Brazo robótico SCARA</h3><p>Diseño y experimentación con mecanismos, movimiento y control.</p>
+          <a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">VER PROCESO <span>↗</span></a>
+        </article>
+        <article class="maker-project-card" data-category="software">
+          <div class="maker-project-visual ops-visual"><span class="visual-tag">SOFTWARE / 002</span><div class="ops-interface"><i></i><i></i><i></i><b>TECNY<span>OPS</span></b><small>EVENT OPERATIONS SYSTEM</small><div class="ops-bars"><i></i><i></i><i></i><i></i><i></i></div></div><span class="visual-coordinate">CONTROL / SYSTEMS</span></div>
+          <div class="maker-project-meta"><span>PYTHON · WEB · REAL TIME</span><span>02 / 03</span></div>
+          <h3>TECNYOPS</h3><p>Plataforma para coordinar operaciones, incidencias y logística de eventos.</p>
+          <a href="#contacto">CONOCER EL PROYECTO <span>↗</span></a>
+        </article>
+        <article class="maker-project-card" data-category="iot">
+          <div class="maker-project-visual iot-visual"><span class="visual-tag">CONNECTED / 003</span><div class="iot-orbit"><b>IoT</b><i></i><i></i><i></i></div><span class="visual-coordinate">ESP32 / MQTT / HOME</span></div>
+          <div class="maker-project-meta"><span>ESP32 · AUTOMATIZACIÓN</span><span>03 / 03</span></div>
+          <h3>Laboratorio conectado</h3><p>Experimentos con microcontroladores, sensores y automatización inteligente.</p>
+          <a href="#youtube">EXPLORAR CONTENIDO <span>↗</span></a>
+        </article>
+      </div>
+      <p class="portfolio-note"><span>+</span> Los proyectos se irán documentando con diagramas, materiales, código fuente y aprendizajes.</p>
     </section>
 
-    <!-- 15. Preguntas Frecuentes -->
-    <section class="section-container">
-        <h3 class="section-title">PREGUNTAS <span>FRECUENTES</span></h3>
-        <div class="faq-grid">
-            <div class="faq-card">
-                <h4>¿Cómo colaborar?</h4>
-                <p>Puedes ponerte en contacto a través de nuestras redes oficiales o correo para proyectos conjuntos y patrocinios.</p>
-            </div>
-            <div class="faq-card">
-                <h4>¿Cómo contactar?</h4>
-                <p>Escríbenos directamente a nuestro correo de soporte o mediante nuestras redes sociales de YouTube y TikTok.</p>
-            </div>
-            <div class="faq-card">
-                <h4>¿Hacen proyectos personalizados?</h4>
-                <p>Desarrollamos sistemas embebidos, prototipos de hardware y automatización orientados a la educación y la industria.</p>
-            </div>
-        </div>
+    <section class="learn-section section-pad reveal" id="aprende">
+      <div class="section-kicker"><span>04 — LEARN BY MAKING</span><span>APRENDE · EXPERIMENTA · CREA</span></div>
+      <div class="learn-intro"><div><p class="eyebrow">KNOWLEDGE BASE / 001</p><h2>APRENDE ALGO.<br><em>CONSTRUYE ALGO.</em></h2></div><p>No necesitas saberlo todo para empezar. Encuentra una idea, entiende sus fundamentos y llévala a la práctica.</p></div>
+      <div class="learning-paths">
+        <a href="herramientas.html" class="learning-path"><span class="path-no">PATH / 01</span><div class="path-symbol">⌁</div><div><h3>Electrónica desde cero</h3><p>Componentes, mediciones, circuitos y diagnóstico.</p></div><span class="path-arrow">↗</span></a>
+        <a href="MORSE.HTML" class="learning-path"><span class="path-no">PATH / 02</span><div class="path-symbol">01</div><div><h3>Lógica y programación</h3><p>Algoritmos, lógica digital y pensamiento computacional.</p></div><span class="path-arrow">↗</span></a>
+        <a href="reparaciones.html" class="learning-path"><span class="path-no">PATH / 03</span><div class="path-symbol">⌘</div><div><h3>Diagnóstico técnico</h3><p>Aprende a observar, medir, probar y encontrar fallas.</p></div><span class="path-arrow">↗</span></a>
+      </div>
     </section>
 
-    <!-- 16. Contacto -->
-    <section class="section-container" id="contacto">
-        <h3 class="section-title">CONTACTO <span>DIRECTO</span></h3>
-        <div class="contact-box">
-            <p>> ¿Tienes una idea o proyecto tecnológico en mente? ¡Conectemos sistemas!</p>
-            <a href="https://www.youtube.com/@tecnybyte" target="_blank" class="cta-btn">[ IR AL CANAL DE YOUTUBE ]</a>
-            <a href="https://www.tiktok.com/@tecnybyte" target="_blank" class="cta-btn secondary" style="margin-left: 15px;">[ IR A TIKTOK ]</a>
-        </div>
+    <section class="maker-manifesto reveal" id="comunidad">
+      <div class="manifesto-grid"><div class="manifesto-label">[ MAKER MINDSET ]<br>NO HAY ATAJOS.<br>HAY EXPERIMENTOS.</div><div><p class="eyebrow">COMUNIDAD TECNYBYTE</p><h2>EL ERROR<br>ES PARTE DEL<br><em>PROCESO.</em></h2><p class="manifesto-copy">Aquí no mostramos solamente el resultado final. También importan las pruebas que fallaron, las ideas que cambiaron y todo lo que aprendimos en el camino.</p><a class="button button-accent" href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">CONSTRUYAMOS JUNTOS <span>↗</span></a></div><div class="manifesto-stamp">MAKE<br>IT<br>REAL<span>®</span></div></div>
     </section>
 
-    <footer>
-        <p>&copy; 2026 <span>TECNYBYTE</span>. Todos los derechos reservados. Ideas • Electrónica • Automatización.</p>
-    </footer>
+    <section class="video-section section-pad reveal" id="youtube">
+      <div class="section-kicker"><span>04 — CONTENIDO Y COMUNIDAD</span><span>APRENDER HACIENDO</span></div>
+      <div class="section-heading-row"><h2>CONOCIMIENTO<br><em>EN CONSTRUCCIÓN.</em></h2><p>Videos, pruebas y experiencias de taller para entender la tecnología desde la práctica.</p></div>
+      <div class="video-feature">
+        <div class="video-wrapper"><iframe src="https://www.youtube-nocookie.com/embed/TEieEGRKZgM" title="Compuerta lógica NOT — TECNYBYTE" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="video-caption"><span>VIDEO DEL CANAL / ELECTRÓNICA DIGITAL</span><h3>Compuerta lógica NOT<br>El inversor lógico</h3><p>Comprende cómo funciona una compuerta inversora y cómo transforma una señal lógica.</p><a class="line-link" href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">VISITAR CANAL <span>↗</span></a></div>
+      </div>
+      <div class="content-links"><a href="reparaciones.html"><span>01</span><b>Banco de reparaciones</b><small>Diagnóstico y restauración</small><i>↗</i></a><a href="herramientas.html"><span>02</span><b>Herramientas técnicas</b><small>Calculadoras y recursos</small><i>↗</i></a><a href="MORSE.HTML"><span>03</span><b>Aprende código Morse</b><small>Explora una herramienta interactiva</small><i>↗</i></a></div>
+    </section>
 
-    <!-- Enlace al Archivo JavaScript general -->
-    <script src="script.js"></script>
+    <section class="logic-section section-pad reveal" id="laboratorio">
+      <div class="section-kicker"><span>05 — LABORATORIO INTERACTIVO</span><span>LOGIC / 001</span></div>
+      <div class="section-heading-row"><h2>EXPERIMENTA CON<br><em>LÓGICA DIGITAL.</em></h2><p>Modifica las entradas y observa cómo responden las compuertas. Una forma rápida de explorar los fundamentos de los sistemas digitales.</p></div>
+      <div class="logic-lab">
+        <div class="logic-inputs"><span>ENTRADAS GLOBALES</span><button class="logic-toggle" id="btn-a" onclick="toggleInput('A')">A <b id="val-a">0</b></button><button class="logic-toggle" id="btn-b" onclick="toggleInput('B')">B <b id="val-b">0</b></button></div>
+        <div class="logic-gates">
+          <div class="gate"><span>GATE / 01</span><b>NOT</b><p>Invierte la entrada A.</p><div id="not-output">SALIDA <strong>1</strong></div><i class="led-indicator active" id="led-not"></i></div>
+          <div class="gate"><span>GATE / 02</span><b>AND</b><p>Activa cuando A y B son 1.</p><div id="and-output">SALIDA <strong>0</strong></div><i class="led-indicator" id="led-and"></i></div>
+          <div class="gate"><span>GATE / 03</span><b>OR</b><p>Activa cuando A o B son 1.</p><div id="or-output">SALIDA <strong>0</strong></div><i class="led-indicator" id="led-or"></i></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto">
+      <div class="contact-inner"><p class="eyebrow">¿TIENES UNA IDEA?</p><h2>VAMOS A<br><em>CONSTRUIRLA.</em></h2><p>La tecnología crece cuando compartimos lo que sabemos y nos atrevemos a experimentar.</p><div class="hero-actions"><a class="button button-accent" href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">YOUTUBE <span>↗</span></a><a class="button button-outline" href="https://www.tiktok.com/@tecnybyte" target="_blank" rel="noopener">TIKTOK <span>↗</span></a></div></div>
+      <div class="contact-mark">TB<span>.</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="#inicio">TECNY<span>BYTE</span></a><span>© 2026 TECNYBYTE. TODOS LOS DERECHOS RESERVADOS.</span><div><a href="reparaciones.html">REPARACIONES</a><a href="herramientas.html">HERRAMIENTAS</a><a href="#inicio">VOLVER ARRIBA ↑</a></div></footer>
+  <div class="social-dock" aria-label="Redes oficiales TECNYBYTE">
+    <a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">YOUTUBE <span>↗</span></a>
+    <a href="https://www.tiktok.com/@tecnybyte" target="_blank" rel="noopener">TIKTOK <span>↗</span></a>
+    <a href="https://github.com/tecnybyte" target="_blank" rel="noopener">GITHUB <span>↗</span></a>
+  </div>
+  <script src="script.js"></script>
 </body>
 </html>

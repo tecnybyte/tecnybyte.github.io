@@ -84,6 +84,20 @@
             background: #1d4ed8;
         }
     </style>
+
+    <!-- SEO: autor del sitio; información editorial, no visible en la interfaz -->
+    <meta name="author" content="José Antonio Pérez Delgado">
+    <meta name="creator" content="José Antonio Pérez Delgado">
+    <meta name="description" content="Herramientas y calculadoras técnicas de TECNYBYTE para electrónica, automatización y aprendizaje maker.">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <link rel="canonical" href="https://tecnybyte.github.io/herramientas.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TECNYBYTE Maker Studio">
+    <meta property="og:title" content="Herramientas técnicas | TECNYBYTE">
+    <meta property="og:description" content="Calculadoras y herramientas para aprender electrónica y tecnología.">
+    <meta property="og:url" content="https://tecnybyte.github.io/herramientas.html">
+    <link rel="stylesheet" href="assets/css/maker-shell.css">
+  <link rel="sitemap" type="application/xml" href="/sitemap.xml">
 </head>
 <body style="display: flex; flex-direction: column; min-height: 100vh; justify-content: space-between;">
 
@@ -92,28 +106,18 @@
     <div class="cursor-follower" id="cursor-follower"></div>
 
     <!-- Encabezado y Navegación -->
-    <header>
-        <div class="logo-container">
-            <div class="tb-logo-badge">
-                <img src="assets/img/favicon.png" alt="Tecnybyte Logo" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
-            </div>
-            <div class="brand-text">
-                <h1>TECNY<span>BYTE</span></h1>
-                <span>Toolkit • Calculadoras Electrónicas</span>
-            </div>
-        </div>
-        <nav id="navMenu">
-            <ul>
-                <li><a href="#inicio" style="color: var(--accent-blue);">Inicio</a></li>
-                <li><a href="#nosotros">Nosotros</a></li>
-                <li><a href="#especialidades">Especialidades</a></li>
-                <li><a href="#youtube">YouTube</a></li>
-                <li><a href="#contacto">Contacto</a></li>
-                <li><a href="reparaciones.html">Reparaciones</a></li>
-                <li><a href="herramientas.html">Herramientas</a></li>
-            </ul>
-        </nav>
-    </header>
+    <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="TECNYBYTE inicio">
+      <img src="assets/img/favicon.png" alt="" class="brand-mark">
+      <span class="brand-name">TECNY<span>BYTE</span><small>TECHNOLOGY SOLUTIONS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <nav class="site-nav" id="navMenu" aria-label="Navegación principal">
+      <a href="index.html" >Inicio<span>↗</span></a><a href="perfil-jose-antonio-perez-delgado.html">Nosotros<span>↗</span></a><a href="index.html#especialidades">Áreas</a>
+      <a href="index.html#proyectos-destacados">Proyectos</a><a href="index.html#aprende">Aprende</a><a href="https://www.youtube.com/@tecnybyte">Contenido</a><a href="#comunidad">Comunidad</a>
+      <a href="herramientas.html" class="active">Herramientas </a>
+    </nav>
+  </header>
 
     <!-- 1. Hero Section -->
     <section class="hero" id="inicio">
