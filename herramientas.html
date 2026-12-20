@@ -98,6 +98,8 @@
     <meta property="og:url" content="https://tecnybyte.github.io/herramientas.html">
     <link rel="stylesheet" href="assets/css/maker-shell.css">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site-header.css">
 </head>
 <body style="display: flex; flex-direction: column; min-height: 100vh; justify-content: space-between;">
 
@@ -107,15 +109,13 @@
 
     <!-- Encabezado y Navegación -->
     <header class="site-header">
-    <a class="brand" href="#inicio" aria-label="TECNYBYTE inicio">
+    <a class="brand" href="index.html" aria-label="TECNYBYTE inicio">
       <img src="assets/img/favicon.png" alt="" class="brand-mark">
       <span class="brand-name">TECNY<span>BYTE</span><small>TECHNOLOGY SOLUTIONS</small></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu"><span></span><span></span></button>
     <nav class="site-nav" id="navMenu" aria-label="Navegación principal">
-      <a href="index.html" >Inicio<span>↗</span></a><a href="perfil-jose-antonio-perez-delgado.html">Nosotros<span>↗</span></a><a href="index.html#especialidades">Áreas</a>
-      <a href="index.html#proyectos-destacados">Proyectos</a><a href="index.html#aprende">Aprende</a><a href="https://www.youtube.com/@tecnybyte">Contenido</a><a href="#comunidad">Comunidad</a>
-      <a href="herramientas.html" class="active">Herramientas </a>
+      <a href="index.html">Inicio</a><a href="perfil-jose-antonio-perez-delgado.html">Perfil del creador</a><a href="index.html#especialidades">Áreas</a><a href="proyectos.html">Proyectos</a><a href="index.html#aprende">Aprende</a><a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">Contenido</a><a href="index.html#comunidad">Comunidad</a><a href="herramientas.html" class="active">Herramientas <span>↗</span></a>
     </nav>
   </header>
 
@@ -410,5 +410,6 @@
         calcularLed();
         calcularDivisor();
     </script>
+<script src="assets/js/site-header.js"></script>
 </body>
 </html>

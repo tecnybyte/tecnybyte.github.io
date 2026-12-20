@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proyectos | TECNYBYTE Maker Studio</title>
+  <meta name="description" content="Proyectos de TECNYBYTE: electrónica, robótica, IoT y software. Incluye el Christmas Player con ESP32, pantalla OLED, LCD I2C y buzzer, con simulador, conexiones y código.">
+  <meta name="author" content="José Antonio Pérez Delgado">
+  <meta name="theme-color" content="#080d18">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://tecnybyte.github.io/proyectos.html">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <meta property="og:title" content="Proyectos | TECNYBYTE Maker Studio">
+  <meta property="og:description" content="Electrónica, robótica, IoT y software documentados con esquemas, código y resultados.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TECNYBYTE Maker Studio">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:url" content="https://tecnybyte.github.io/proyectos.html">
+  <meta property="og:image" content="https://tecnybyte.github.io/assets/img/proyectos/navidad-real.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/maker-shell.css">
+  <link rel="stylesheet" href="assets/css/proyectos.css">
+  <link rel="stylesheet" href="assets/css/site-header.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Proyectos | TECNYBYTE","url":"https://tecnybyte.github.io/proyectos.html","isPartOf":{"@id":"https://tecnybyte.github.io/#website"},"author":{"@id":"https://tecnybyte.github.io/perfil-jose-antonio-perez-delgado.html#person"}}</script>
+</head>
+<body class="home-page">
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="TECNYBYTE inicio">
+      <img src="assets/img/favicon.png" alt="" class="brand-mark">
+      <span class="brand-name">TECNY<span>BYTE</span><small>TECHNOLOGY SOLUTIONS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu"><span></span><span></span></button>
+    <nav class="site-nav" id="navMenu" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a><a href="perfil-jose-antonio-perez-delgado.html">Perfil del creador</a><a href="index.html#especialidades">Áreas</a><a href="proyectos.html" class="active">Proyectos</a><a href="index.html#aprende">Aprende</a><a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">Contenido</a><a href="index.html#comunidad">Comunidad</a><a href="herramientas.html">Herramientas <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="maker-projects pj-catalog section-pad reveal" id="catalogo">
+      <div class="section-kicker"><span>PROYECTOS — MAKER PORTFOLIO</span><span>TECNYBYTE / LAB</span></div>
+      <div class="section-heading-row"><h2>LO QUE SE<br><em>CONSTRUYE AQUÍ.</em></h2><p>Cada proyecto se documenta con esquema de conexiones, código y resultados. Toca un proyecto para abrir su ventana con toda la información.</p></div>
+      <div class="project-filterbar">
+        <span>EXPLORAR POR DISCIPLINA</span>
+        <div class="project-filters" role="group" aria-label="Filtrar proyectos">
+          <button class="filter-chip active" data-filter="all">Todos</button>
+          <button class="filter-chip" data-filter="iot">IoT</button>
+          <button class="filter-chip" data-filter="robotica">Robótica</button>
+          <button class="filter-chip" data-filter="software">Software</button>
+        </div>
+      </div>
+      <div class="maker-project-grid" id="makerProjectGrid">
+        <!-- Para agregar un proyecto: copia una <article>, cambia data-category, textos y enlace. -->
+        <article class="maker-project-card" data-category="iot" data-open="navidad" tabindex="-1">
+          <div class="maker-project-visual xmas-visual"><img src="assets/img/proyectos/navidad-real.jpg" width="566" height="806" loading="lazy" alt="Christmas Player armado en protoboard: ESP32, LCD, OLED y buzzer"><span class="visual-tag">NAVIDAD / 004</span><span class="visual-coordinate">ESP32 / OLED / LCD</span></div>
+          <div class="maker-project-meta"><span>ESP32 · AUDIO · DISPLAYS</span><span>NUEVO</span></div>
+          <h3>Christmas Player</h3><p>Mini reproductor de villancicos con letra en LCD y mascota animada en OLED.</p>
+          <a href="#navidad" data-open="navidad">ABRIR PROYECTO <span>↗</span></a>
+        </article>
+        <article class="maker-project-card" data-category="robotica">
+          <div class="maker-project-visual scara-visual"><img src="assets/img/scara_robot.jpeg" alt="Prototipo de brazo robótico SCARA"><span class="visual-tag">HARDWARE / 001</span><b>SCARA<br>ROBOT</b><span class="visual-coordinate">19° 02' N / LAB</span></div>
+          <div class="maker-project-meta"><span>ROBÓTICA · MECATRÓNICA</span><span>001</span></div>
+          <h3>Brazo robótico SCARA</h3><p>Diseño y experimentación con mecanismos, movimiento y control.</p>
+          <a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">VER PROCESO <span>↗</span></a>
+        </article>
+        <article class="maker-project-card" data-category="software">
+          <div class="maker-project-visual ops-visual"><span class="visual-tag">SOFTWARE / 002</span><div class="ops-interface"><i></i><i></i><i></i><b>TECNY<span>OPS</span></b><small>EVENT OPERATIONS SYSTEM</small><div class="ops-bars"><i></i><i></i><i></i><i></i><i></i></div></div><span class="visual-coordinate">CONTROL / SYSTEMS</span></div>
+          <div class="maker-project-meta"><span>PYTHON · WEB · REAL TIME</span><span>002</span></div>
+          <h3>TECNYOPS</h3><p>Plataforma para coordinar operaciones, incidencias y logística de eventos.</p>
+          <a href="perfil-jose-antonio-perez-delgado.html">CONOCER EL PROYECTO <span>↗</span></a>
+        </article>
+        <article class="maker-project-card" data-category="iot">
+          <div class="maker-project-visual iot-visual"><span class="visual-tag">CONNECTED / 003</span><div class="iot-orbit"><b>IoT</b><i></i><i></i><i></i></div><span class="visual-coordinate">ESP32 / MQTT / HOME</span></div>
+          <div class="maker-project-meta"><span>ESP32 · AUTOMATIZACIÓN</span><span>003</span></div>
+          <h3>Laboratorio conectado</h3><p>Experimentos con microcontroladores, sensores y automatización inteligente.</p>
+          <a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">EXPLORAR CONTENIDO <span>↗</span></a>
+        </article>
+        <article class="maker-project-card is-soon" data-category="soon">
+          <div class="maker-project-visual" aria-hidden="true">+</div>
+          <div class="maker-project-meta"><span>EN CONSTRUCCIÓN</span><span>005</span></div>
+          <h3>Próximo proyecto</h3><p>Aquí aparecerá el siguiente experimento del taller.</p>
+        </article>
+      </div>
+      <p class="portfolio-note"><span>+</span> Los proyectos se irán documentando con diagramas, materiales, código fuente y aprendizajes.</p>
+    </section>
+
+    <!-- VENTANA DE PROYECTO: el id debe coincidir con data-open de su tarjeta -->
+    <div class="pw" id="navidad" role="dialog" aria-modal="true" aria-labelledby="navidad-titulo" hidden>
+      <div class="pw-backdrop" data-close></div>
+      <div class="pw-panel">
+        <div class="pw-bar"><span>PROYECTO 004 / CHRISTMAS PLAYER</span><button class="pw-close" type="button" data-close aria-label="Cerrar proyecto">CERRAR <b>✕</b></button></div>
+    <section class="ficha section-pad" id="navidad" aria-labelledby="navidad-titulo">
+      <div class="section-kicker"><span>PROYECTO 004 — FICHA TÉCNICA</span><span>ESP32 / LCD I2C / OLED / BUZZER</span></div>
+      <div class="section-heading-row"><h2 id="navidad-titulo">CHRISTMAS<br><em>PLAYER.</em></h2><p>Cinco villancicos tocados por un buzzer pasivo, con la letra en una pantalla LCD y una mascota que baila en la OLED. Pruébalo aquí antes de armarlo.</p></div>
+
+      <div class="ficha-grid">
+        <div class="device" aria-label="Simulador del Christmas Player">
+          <div class="device-label"><span>SIMULADOR EN NAVEGADOR</span><b id="deviceState">LISTO</b></div>
+          <div class="oled-wrap"><canvas id="oled" width="128" height="64" role="img" aria-label="Pantalla OLED con la mascota de TECNYBYTE"></canvas></div>
+          <div class="lcd" id="lcd" aria-live="off" aria-label="Pantalla LCD 16x2"></div>
+          <div class="playlist" id="playlist" role="group" aria-label="Canciones"></div>
+          <div class="controls">
+            <button class="button button-accent" id="btnPlay" type="button">REPRODUCIR <span>▶</span></button>
+            <button class="button stop" id="btnStop" type="button">DETENER <span>■</span></button>
+            <label class="vol">VOLUMEN <input type="range" id="vol" min="0" max="100" value="60" aria-label="Volumen"></label>
+          </div>
+          <div class="serial">
+            <pre id="serialLog" aria-label="Monitor Serial simulado"></pre>
+            <form id="serialForm" autocomplete="off"><input id="serialIn" inputmode="numeric" placeholder="Escribe 1-5 y pulsa Enter" aria-label="Número de canción"><button type="submit">ENVIAR</button></form>
+          </div>
+        </div>
+
+        <div class="ficha-info">
+          <p class="eyebrow">QUÉ HACE</p>
+          <h3>Música, letra y animación al mismo tiempo.</h3>
+          <p>El ESP32 toca la melodía sin bloquear el programa, así que la letra del LCD y la mascota de la OLED avanzan al ritmo de cada nota. Las canciones se eligen escribiendo un número en el Monitor Serial.</p>
+          <dl class="spec">
+            <div><dt>Microcontrolador</dt><dd>ESP32 DevKit</dd></div>
+            <div><dt>Pantalla de letra</dt><dd>LCD 16x2 I2C (0x27)</dd></div>
+            <div><dt>Pantalla gráfica</dt><dd>OLED SSD1306 128x64 (0x3C)</dd></div>
+            <div><dt>Sonido</dt><dd>Buzzer pasivo en GPIO 25</dd></div>
+            <div><dt>Canciones</dt><dd>Jingle Bells, We Wish You a Merry Christmas, Deck the Halls, Silent Night, Joy to the World</dd></div>
+            <div><dt>Monitor Serial</dt><dd>115200 baudios</dd></div>
+          </dl>
+          <div class="note">El simulador reproduce las mismas notas, tiempos y letras del código del ESP32. Un buzzer real suena más agudo y con menos cuerpo que tus bocinas.</div>
+        </div>
+      </div>
+
+      <div class="ficha-sub">
+        <p class="eyebrow">ASÍ QUEDÓ</p>
+        <h3>El proyecto <em>armado.</em></h3>
+        <figure class="real-photo"><img src="assets/img/proyectos/navidad-real.jpg" width="566" height="806" loading="lazy" alt="Christmas Player en protoboard con LCD mostrando Esperando y OLED con la mascota"><figcaption>PROTOTIPO REAL / PROTOBOARD</figcaption></figure>
+      </div>
+
+      <div class="ficha-sub">
+        <p class="eyebrow">CONEXIONES</p>
+        <h3>Cómo se <em>conecta.</em></h3>
+        <div class="wiring">
+          <figure><img src="assets/img/proyectos/navidad-conexiones.png" width="578" height="445" loading="lazy" alt="Diagrama de conexiones: ESP32 con buzzer, pantalla OLED y LCD I2C"><figcaption>DIAGRAMA DE CONEXIONES / ESP32 + LCD + OLED + BUZZER</figcaption></figure>
+          <div>
+            <div class="table-scroll"><table class="pins">
+              <thead><tr><th>Componente</th><th>Pin del módulo</th><th>ESP32</th></tr></thead>
+              <tbody>
+                <tr><td>OLED</td><td>GND</td><td>GND</td></tr>
+                <tr><td>OLED</td><td>VCC</td><td>3V3</td></tr>
+                <tr><td>OLED</td><td>SDA</td><td><code>GPIO 21</code></td></tr>
+                <tr><td>OLED</td><td>SCL</td><td><code>GPIO 22</code></td></tr>
+                <tr><td>LCD I2C</td><td>GND</td><td>GND</td></tr>
+                <tr><td>LCD I2C</td><td>VCC</td><td>5V (VIN)</td></tr>
+                <tr><td>LCD I2C</td><td>SDA</td><td><code>GPIO 21</code></td></tr>
+                <tr><td>LCD I2C</td><td>SCL</td><td><code>GPIO 22</code></td></tr>
+                <tr><td>Buzzer pasivo</td><td>+</td><td><code>GPIO 25</code></td></tr>
+                <tr><td>Buzzer pasivo</td><td>−</td><td>GND</td></tr>
+              </tbody>
+            </table></div>
+            <div class="note">La LCD y la OLED comparten el mismo bus I2C (SDA y SCL). La mayoría de las LCD 1602 con módulo I2C necesitan 5 V; la OLED va a 3.3 V. Verifica la alimentación de tu módulo y, si la LCD enciende sin mostrar texto, ajusta el potenciómetro de contraste.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ficha-sub">
+        <p class="eyebrow">ARMADO</p>
+        <h3>Materiales y <em>código.</em></h3>
+        <div class="build-cols">
+          <div><h4>Materiales</h4><ul><li>ESP32 DevKit</li><li>LCD 1602 con módulo I2C</li><li>OLED SSD1306 128x64 I2C</li><li>Buzzer pasivo</li><li>Protoboard y cables dupont</li></ul></div>
+          <div><h4>Librerías (Arduino IDE)</h4><ul><li><code>LiquidCrystal_I2C</code></li><li><code>Adafruit GFX Library</code></li><li><code>Adafruit SSD1306</code></li><li>Placa ESP32 (Espressif) versión 3.x o superior, que incluye <code>tone()</code></li></ul></div>
+          <div><h4>Para usarlo</h4><ol><li>Conecta todo según el diagrama.</li><li>Abre el <code>.ino</code> y súbelo al ESP32.</li><li>Abre el Monitor Serial a 115200 baudios.</li><li>Escribe un número del 1 al 5 y pulsa Enter.</li></ol></div>
+        </div>
+        <div class="downloads">
+          <a class="button button-accent" href="assets/proyectos/navidad-reproductor/navidad_reproductor_de_musica.ino" download>DESCARGAR CÓDIGO .INO <span>↓</span></a>
+          <a class="button button-outline" href="assets/img/proyectos/navidad-conexiones.png" download>DESCARGAR DIAGRAMA <span>↓</span></a>
+        </div>
+      </div>
+    </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><a class="footer-brand" href="index.html">TECNY<span>BYTE</span></a><span>© 2026 TECNYBYTE. TODOS LOS DERECHOS RESERVADOS.</span><div><a href="proyectos.html">PROYECTOS</a><a href="reparaciones.html">REPARACIONES</a><a href="herramientas.html">HERRAMIENTAS</a><a href="#catalogo">VOLVER ARRIBA ↑</a></div></footer>
+  <div class="social-dock" aria-label="Redes oficiales TECNYBYTE">
+    <a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">YOUTUBE <span>↗</span></a>
+    <a href="https://www.tiktok.com/@tecnybyte" target="_blank" rel="noopener">TIKTOK <span>↗</span></a>
+    <a href="https://github.com/tecnybyte" target="_blank" rel="noopener">GITHUB <span>↗</span></a>
+  </div>
+  <script src="assets/js/navidad-data.js"></script>
+  <script src="script.js"></script>
+  <script src="assets/js/navidad-player.js"></script>
+  <script src="assets/js/project-windows.js"></script>
+  <script src="assets/js/site-header.js"></script>
+</body>
+</html>

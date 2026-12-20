@@ -1,6 +1,5 @@
 document.addEventListener('DOMContentLoaded',()=>{
- const menu=document.getElementById('menuToggle'),nav=document.getElementById('navMenu');
- if(menu&&nav){menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}))}
+ // El menú del encabezado vive en assets/js/site-header.js
  const progress=document.getElementById('scroll-progress');
  const update=()=>{if(!progress)return;const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?scrollY/max*100:0)+'%'};
  addEventListener('scroll',update,{passive:true});update();

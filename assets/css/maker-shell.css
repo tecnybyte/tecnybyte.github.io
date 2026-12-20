@@ -25,3 +25,5 @@ button,.calc-btn,.cta-btn,.watch-yt-btn{border-radius:3px!important}
 #navMenu a{font-family:"DM Mono",monospace!important;font-size:10px!important;text-transform:uppercase!important;letter-spacing:.6px!important}
 #navMenu a:hover{color:var(--tb-orange)!important}
 @media(max-width:760px){.maker-sub-header{align-items:flex-start;flex-direction:column}.maker-sub-nav{gap:12px}.morse-global-nav{align-items:flex-start;flex-direction:column}.morse-global-nav nav{flex-wrap:wrap}.maker-sub-brand{font-size:18px}}
+/* Móvil: evita que los titulares largos ensanchen la página */
+@media(max-width:680px){.about-grid>*,.section-heading-row>*{min-width:0}.about-heading h2{font-size:clamp(40px,12.5vw,65px)}.hero-copy h1{font-size:clamp(44px,13vw,85px)}.section-heading-row h2{font-size:clamp(40px,13vw,57px)}}

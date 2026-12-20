@@ -1,0 +1,33 @@
+<!-- PLANTILLA DE PROYECTO — copia los dos bloques dentro de proyectos.html y cambia "mi-proyecto" por un id único (sin espacios). -->
+
+<!-- 1) TARJETA: va dentro de <div class="maker-project-grid"> -->
+<article class="maker-project-card" data-category="iot" data-open="mi-proyecto" tabindex="-1">
+  <div class="maker-project-visual"><img src="assets/img/proyectos/mi-foto.jpg" alt="Descripción de la foto" loading="lazy"><span class="visual-tag">CATEGORÍA / 00X</span><span class="visual-coordinate">TECNOLOGÍAS</span></div>
+  <div class="maker-project-meta"><span>ETIQUETAS</span><span>00X</span></div>
+  <h3>Nombre del proyecto</h3><p>Una frase que explique qué hace.</p>
+  <a href="#mi-proyecto" data-open="mi-proyecto">ABRIR PROYECTO <span>↗</span></a>
+</article>
+
+<!-- 2) VENTANA: va dentro de <main>, después de la sección del catálogo -->
+<div class="pw" id="mi-proyecto" role="dialog" aria-modal="true" aria-labelledby="mi-proyecto-titulo" hidden>
+  <div class="pw-backdrop" data-close></div>
+  <div class="pw-panel">
+    <div class="pw-bar"><span>PROYECTO 00X / NOMBRE</span><button class="pw-close" type="button" data-close aria-label="Cerrar proyecto">CERRAR <b>✕</b></button></div>
+    <section class="ficha section-pad">
+      <div class="section-kicker"><span>PROYECTO 00X — FICHA TÉCNICA</span><span>TECNOLOGÍAS</span></div>
+      <div class="section-heading-row"><h2 id="mi-proyecto-titulo">NOMBRE DEL<br><em>PROYECTO.</em></h2><p>Una o dos frases sobre qué hace.</p></div>
+      <div class="ficha-grid">
+        <figure class="real-photo"><img src="assets/img/proyectos/mi-foto.jpg" alt="Descripción"><figcaption>FOTO DEL PROYECTO</figcaption></figure>
+        <div class="ficha-info">
+          <p class="eyebrow">QUÉ HACE</p><h3>Titular corto.</h3><p>Explicación.</p>
+          <dl class="spec"><div><dt>Microcontrolador</dt><dd>ESP32</dd></div></dl>
+        </div>
+      </div>
+      <div class="ficha-sub">
+        <p class="eyebrow">ARMADO</p><h3>Materiales y <em>código.</em></h3>
+        <div class="build-cols"><div><h4>Materiales</h4><ul><li>...</li></ul></div><div><h4>Librerías</h4><ul><li>...</li></ul></div><div><h4>Para usarlo</h4><ol><li>...</li></ol></div></div>
+        <div class="downloads"><a class="button button-accent" href="assets/proyectos/mi-proyecto/archivo.ino" download>DESCARGAR CÓDIGO <span>↓</span></a></div>
+      </div>
+    </section>
+  </div>
+</div>

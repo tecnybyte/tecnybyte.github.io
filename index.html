@@ -43,6 +43,7 @@
   </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://tecnybyte.github.io/#website","url":"https://tecnybyte.github.io/","name":"TECNYBYTE","inLanguage":"es-MX","publisher":{"@id":"https://tecnybyte.github.io/#brand"}},{"@type":"Organization","@id":"https://tecnybyte.github.io/#brand","name":"TECNYBYTE","url":"https://tecnybyte.github.io/","description":"Maker studio de electrónica, robótica, IoT, programación, impresión 3D y automatización.","founder":{"@id":"https://tecnybyte.github.io/perfil-jose-antonio-perez-delgado.html#person"},"sameAs":["https://www.youtube.com/@tecnybyte","https://www.tiktok.com/@tecnybyte","https://github.com/tecnybyte"]},{"@type":"Person","@id":"https://tecnybyte.github.io/perfil-jose-antonio-perez-delgado.html#person","name":"José Antonio Pérez Delgado","url":"https://tecnybyte.github.io/perfil-jose-antonio-perez-delgado.html","description":"Creador de TECNYBYTE, maker y desarrollador de software para eventos. Interesado en electrónica, programación, robótica, IoT e impresión 3D.","alumniOf":{"@type":"EducationalOrganization","name":"CBTIS 229"},"affiliation":{"@type":"EducationalOrganization","name":"Universidad Tecnológica de Tehuacán"},"memberOf":{"@type":"SportsOrganization","name":"Escudería Gallos Racing","url":"https://escuderiagallosracing.github.io/"},"sameAs":["https://www.youtube.com/@tecnybyte","https://www.tiktok.com/@tecnybyte","https://github.com/tecnybyte"],"knowsAbout":["Electrónica","Mecatrónica","Desarrollo de software","Internet de las cosas","Robótica","Impresión 3D","Automatización"]}]}</script>
+  <link rel="stylesheet" href="assets/css/site-header.css">
 </head>
 <body class="home-page">
   <div class="scroll-progress" id="scroll-progress"></div>
@@ -51,11 +52,9 @@
       <img src="assets/img/favicon.png" alt="" class="brand-mark">
       <span class="brand-name">TECNY<span>BYTE</span><small>TECHNOLOGY SOLUTIONS</small></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu"><span></span><span></span></button>
     <nav class="site-nav" id="navMenu" aria-label="Navegación principal">
-      <a href="#inicio" class="active">Inicio</a><a href="perfil-jose-antonio-perez-delgado.html">Perfil del creador</a><a href="#especialidades">Áreas</a>
-      <a href="#proyectos-destacados">Proyectos</a><a href="#aprende">Aprende</a><a href="https://www.youtube.com/@tecnybyte">Contenido</a><a href="#comunidad">Comunidad</a>
-      <a href="herramientas.html">Herramientas <span>↗</span></a>
+      <a href="#inicio" class="active">Inicio</a><a href="perfil-jose-antonio-perez-delgado.html">Perfil del creador</a><a href="#especialidades">Áreas</a><a href="proyectos.html">Proyectos</a><a href="#aprende">Aprende</a><a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">Contenido</a><a href="#comunidad">Comunidad</a><a href="herramientas.html">Herramientas <span>↗</span></a>
     </nav>
   </header>
 
@@ -166,6 +165,7 @@
         </article>
       </div>
       <p class="portfolio-note"><span>+</span> Los proyectos se irán documentando con diagramas, materiales, código fuente y aprendizajes.</p>
+      <div class="hero-actions" style="margin-top:34px"><a class="button button-accent" href="proyectos.html">VER TODOS LOS PROYECTOS <span>↗</span></a></div>
     </section>
 
     <section class="learn-section section-pad reveal" id="aprende">
@@ -211,12 +211,13 @@
     </section>
   </main>
 
-  <footer class="site-footer"><a class="footer-brand" href="#inicio">TECNY<span>BYTE</span></a><span>© 2026 TECNYBYTE. TODOS LOS DERECHOS RESERVADOS.</span><div><a href="reparaciones.html">REPARACIONES</a><a href="herramientas.html">HERRAMIENTAS</a><a href="#inicio">VOLVER ARRIBA ↑</a></div></footer>
+  <footer class="site-footer"><a class="footer-brand" href="#inicio">TECNY<span>BYTE</span></a><span>© 2026 TECNYBYTE. TODOS LOS DERECHOS RESERVADOS.</span><div><a href="proyectos.html">PROYECTOS</a><a href="reparaciones.html">REPARACIONES</a><a href="herramientas.html">HERRAMIENTAS</a><a href="#inicio">VOLVER ARRIBA ↑</a></div></footer>
   <div class="social-dock" aria-label="Redes oficiales TECNYBYTE">
     <a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">YOUTUBE <span>↗</span></a>
     <a href="https://www.tiktok.com/@tecnybyte" target="_blank" rel="noopener">TIKTOK <span>↗</span></a>
     <a href="https://github.com/tecnybyte" target="_blank" rel="noopener">GITHUB <span>↗</span></a>
   </div>
   <script src="script.js"></script>
+<script src="assets/js/site-header.js"></script>
 </body>
 </html>

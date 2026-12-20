@@ -18,6 +18,8 @@
   <meta name="description" content="Procesos de diagnóstico, mantenimiento y reparación de herramientas, electrónica y hardware.">
   <link rel="stylesheet" href="assets/css/maker-shell.css">
   <link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site-header.css">
 </head>
 <body style="display: flex; flex-direction: column; min-height: 100vh; justify-content: space-between;">
 
@@ -26,13 +28,16 @@
     <div class="cursor-follower" id="cursor-follower"></div>
 
     <!-- Encabezado y Navegación -->
-    <header class="maker-sub-header">
-      <a class="maker-sub-brand" href="index.html"><img src="assets/img/favicon.png" alt=""><span>TECNY<span>BYTE</span><small>MAKER STUDIO</small></span></a>
-      <nav class="maker-sub-nav" aria-label="Navegación principal">
-        <a href="index.html">Inicio</a><a href="index.html#proyectos-destacados">Proyectos</a><a href="index.html#aprende">Aprende</a>
-        <a href="herramientas.html">Herramientas</a><a href="reparaciones.html">Reparaciones</a><a href="MORSE.HTML">Morse Lab</a>
-      </nav>
-    </header>
+    <header class="site-header">
+    <a class="brand" href="index.html" aria-label="TECNYBYTE inicio">
+      <img src="assets/img/favicon.png" alt="" class="brand-mark">
+      <span class="brand-name">TECNY<span>BYTE</span><small>TECHNOLOGY SOLUTIONS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu"><span></span><span></span></button>
+    <nav class="site-nav" id="navMenu" aria-label="Navegación principal">
+      <a href="index.html">Inicio</a><a href="perfil-jose-antonio-perez-delgado.html">Perfil del creador</a><a href="index.html#especialidades">Áreas</a><a href="proyectos.html">Proyectos</a><a href="index.html#aprende">Aprende</a><a href="https://www.youtube.com/@tecnybyte" target="_blank" rel="noopener">Contenido</a><a href="index.html#comunidad">Comunidad</a><a href="herramientas.html">Herramientas <span>↗</span></a>
+    </nav>
+  </header>
 
     <!-- 1. Hero Section -->
     <section class="hero" id="inicio">
@@ -120,5 +125,6 @@
 
     <!-- Script del cursor y efectos -->
     <script src="script.js"></script>
+<script src="assets/js/site-header.js"></script>
 </body>
 </html>
